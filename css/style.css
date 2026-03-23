@@ -1,0 +1,21 @@
+/*
+    Name: K'Yanna Washington
+    Purpose: 
+    This file adds custom styles on top of Bootstrap's default styling.
+*/
+
+/* Applies styles to the entire page */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Sets clean, readable font */
+}
+
+/* Styles images inside cards */
+.card img {
+    height: 100%; /* Makes image fill available height */
+    object-fit: cover; /* Prevents stretching and keeps proportions */
+}
+
+/* Styles headings */
+h1, h2 {
+    color: #212529; /* Dark gray color for better readability */
+}
